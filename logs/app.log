@@ -1,0 +1,216 @@
+2026-04-15 06:49:44.822 [main] INFO  ru.university.montecarlo.Main - Application started
+2026-04-15 06:49:44.960 [main] INFO  ru.university.montecarlo.Main - Configuration loaded: AppConfig{figureType='DEF', randomSeed=42, experimentSizes=[1000, 10000, 100000, 1000000, 10000000], geometry=GeometryConfig{fx=4.0, fy=0.0, ex=7.0, ey=8.0, dx=15.0, dy=0.0, circleCenterX=7.0, circleCenterY=0.0, radius=8.0}, logging=LoggingConfig{level='INFO', file='logs/app.log'}, output=OutputConfig{exportCsv=true, csvPath='docs/experiment-results.csv'}}
+2026-04-15 06:49:44.962 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 5 sample sizes
+2026-04-15 06:49:44.962 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 06:49:44.963 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.5015
+2026-04-15 06:49:44.963 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.5015
+2026-04-15 06:49:44.963 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 06:49:44.964 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.8195
+2026-04-15 06:49:44.964 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.8195
+2026-04-15 06:49:44.964 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 06:49:44.968 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=4.4276
+2026-04-15 06:49:44.968 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=4.4276
+2026-04-15 06:49:44.968 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000000
+2026-04-15 06:49:44.988 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707441, outside=292559, estimatedArea=62.254808, exactArea=62.26548245743669, relativeError=1.7143458968602135E-4, timeMs=19.5699
+2026-04-15 06:49:44.988 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000000, area=62.254808, error=1.7143458968602135E-4, timeMs=19.5699
+2026-04-15 06:49:44.988 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000000
+2026-04-15 06:49:45.186 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000000, inside=7073487, outside=2926513, estimatedArea=62.2466856, exactArea=62.26548245743669, relativeError=3.018824667349151E-4, timeMs=197.4367
+2026-04-15 06:49:45.186 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000000, area=62.2466856, error=3.018824667349151E-4, timeMs=197.4367
+2026-04-15 06:49:45.186 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 5
+2026-04-15 06:49:45.192 [main] INFO  ru.university.montecarlo.Main - Results exported to CSV: docs/experiment-results.csv
+2026-04-15 06:49:45.192 [main] INFO  ru.university.montecarlo.Main - Application finished successfully
+2026-04-15 12:50:33.698 [main] INFO  ru.university.montecarlo.Main - Application started
+2026-04-15 12:50:33.805 [main] INFO  ru.university.montecarlo.Main - Configuration loaded: AppConfig{figureType='DEF', randomSeed=42, experimentSizes=[1000, 10000, 100000, 1000000, 10000000], geometry=GeometryConfig{fx=4.0, fy=0.0, ex=7.0, ey=8.0, dx=15.0, dy=0.0, circleCenterX=7.0, circleCenterY=0.0, radius=8.0}, logging=LoggingConfig{level='INFO', file='logs/app.log'}, output=OutputConfig{exportCsv=true, csvPath='docs/experiment-results.csv'}}
+2026-04-15 12:50:33.807 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 5 sample sizes
+2026-04-15 12:50:33.807 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 12:50:33.807 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.574401
+2026-04-15 12:50:33.808 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.574401
+2026-04-15 12:50:33.808 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 12:50:33.809 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.8921
+2026-04-15 12:50:33.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.8921
+2026-04-15 12:50:33.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 12:50:33.813 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=4.4717
+2026-04-15 12:50:33.813 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=4.4717
+2026-04-15 12:50:33.813 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000000
+2026-04-15 12:50:33.833 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707441, outside=292559, estimatedArea=62.254808, exactArea=62.26548245743669, relativeError=1.7143458968602135E-4, timeMs=19.6307
+2026-04-15 12:50:33.833 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000000, area=62.254808, error=1.7143458968602135E-4, timeMs=19.6307
+2026-04-15 12:50:33.833 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000000
+2026-04-15 12:50:34.028 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000000, inside=7073487, outside=2926513, estimatedArea=62.2466856, exactArea=62.26548245743669, relativeError=3.018824667349151E-4, timeMs=194.4249
+2026-04-15 12:50:34.028 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000000, area=62.2466856, error=3.018824667349151E-4, timeMs=194.4249
+2026-04-15 12:50:34.028 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 5
+2026-04-15 12:50:34.033 [main] INFO  ru.university.montecarlo.Main - Results exported to CSV: docs/experiment-results.csv
+2026-04-15 12:50:34.034 [main] INFO  ru.university.montecarlo.Main - Application finished successfully
+2026-04-15 12:51:42.173 [main] INFO  ru.university.montecarlo.Main - Application started
+2026-04-15 12:51:42.277 [main] INFO  ru.university.montecarlo.Main - Configuration loaded: AppConfig{figureType='DEF', randomSeed=42, experimentSizes=[1000, 10000, 100000, 1000000, 10000000], geometry=GeometryConfig{fx=4.0, fy=0.0, ex=7.0, ey=8.0, dx=15.0, dy=0.0, circleCenterX=7.0, circleCenterY=0.0, radius=8.0}, logging=LoggingConfig{level='INFO', file='logs/app.log'}, output=OutputConfig{exportCsv=true, csvPath='docs/experiment-results.csv'}}
+2026-04-15 12:51:42.279 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 5 sample sizes
+2026-04-15 12:51:42.279 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 12:51:42.280 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.511401
+2026-04-15 12:51:42.280 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.511401
+2026-04-15 12:51:42.281 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 12:51:42.282 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=1.1525
+2026-04-15 12:51:42.282 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=1.1525
+2026-04-15 12:51:42.282 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 12:51:42.286 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=4.374501
+2026-04-15 12:51:42.286 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=4.374501
+2026-04-15 12:51:42.286 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000000
+2026-04-15 12:51:42.306 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707441, outside=292559, estimatedArea=62.254808, exactArea=62.26548245743669, relativeError=1.7143458968602135E-4, timeMs=19.628299
+2026-04-15 12:51:42.306 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000000, area=62.254808, error=1.7143458968602135E-4, timeMs=19.628299
+2026-04-15 12:51:42.306 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000000
+2026-04-15 12:51:42.502 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000000, inside=7073487, outside=2926513, estimatedArea=62.2466856, exactArea=62.26548245743669, relativeError=3.018824667349151E-4, timeMs=196.167501
+2026-04-15 12:51:42.502 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000000, area=62.2466856, error=3.018824667349151E-4, timeMs=196.167501
+2026-04-15 12:51:42.502 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 5
+2026-04-15 12:51:42.507 [main] INFO  ru.university.montecarlo.Main - Results exported to CSV: docs/experiment-results.csv
+2026-04-15 12:51:42.507 [main] INFO  ru.university.montecarlo.Main - Application finished successfully
+2026-04-15 12:51:49.705 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=50000, inside=35372, outside=14628, estimatedArea=62.25472, exactArea=62.26548245743669, relativeError=1.7284789279594658E-4, timeMs=4.0599
+2026-04-15 12:51:49.729 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707292, outside=292708, estimatedArea=62.241696, exactArea=62.26548245743669, relativeError=3.82016753069444E-4, timeMs=21.1589
+2026-04-15 12:51:49.733 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7046, outside=2954, estimatedArea=62.0048, exactArea=62.26548245743669, relativeError=0.004186628725070645, timeMs=0.3247
+2026-04-15 12:51:49.734 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.034999
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.034999
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3074
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3074
+2026-04-15 12:51:49.735 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 12:51:49.739 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.1686
+2026-04-15 12:51:49.739 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.1686
+2026-04-15 12:51:49.739 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-04-15 12:51:49.739 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 2 sample sizes
+2026-04-15 12:51:49.739 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0366
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0366
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3411
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3411
+2026-04-15 12:51:49.740 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 2
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0369
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0369
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 12:51:49.741 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.353599
+2026-04-15 12:51:49.742 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.353599
+2026-04-15 12:51:49.742 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 12:51:49.747 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=5.4843
+2026-04-15 12:51:49.747 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=5.4843
+2026-04-15 12:51:49.747 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-04-15 22:22:46.016 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=50000, inside=35372, outside=14628, estimatedArea=62.25472, exactArea=62.26548245743669, relativeError=1.7284789279594658E-4, timeMs=6.1322
+2026-04-15 22:22:46.109 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707292, outside=292708, estimatedArea=62.241696, exactArea=62.26548245743669, relativeError=3.82016753069444E-4, timeMs=26.1219
+2026-04-15 22:22:46.127 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7046, outside=2954, estimatedArea=62.0048, exactArea=62.26548245743669, relativeError=0.004186628725070645, timeMs=0.306
+2026-04-15 22:22:46.131 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-04-15 22:22:46.132 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 22:22:46.133 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.036
+2026-04-15 22:22:46.136 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.036
+2026-04-15 22:22:46.137 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 22:22:46.139 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3701
+2026-04-15 22:22:46.140 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3701
+2026-04-15 22:22:46.143 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 22:22:46.147 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.0093
+2026-04-15 22:22:46.164 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.0093
+2026-04-15 22:22:46.165 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-04-15 22:22:46.168 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 2 sample sizes
+2026-04-15 22:22:46.171 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 22:22:46.172 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0956
+2026-04-15 22:22:46.176 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0956
+2026-04-15 22:22:46.181 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 22:22:46.183 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.4914
+2026-04-15 22:22:46.186 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.4914
+2026-04-15 22:22:46.187 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 2
+2026-04-15 22:22:46.193 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-04-15 22:22:46.195 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-04-15 22:22:46.196 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0366
+2026-04-15 22:22:46.200 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0366
+2026-04-15 22:22:46.201 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-04-15 22:22:46.202 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.4477
+2026-04-15 22:22:46.203 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.4477
+2026-04-15 22:22:46.204 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-04-15 22:22:46.210 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=2.4107
+2026-04-15 22:22:46.215 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=2.4107
+2026-04-15 22:22:46.216 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-06-21 14:19:26.775 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=50000, inside=35372, outside=14628, estimatedArea=62.25472, exactArea=62.26548245743669, relativeError=1.7284789279594658E-4, timeMs=4.5649
+2026-06-21 14:19:26.804 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707292, outside=292708, estimatedArea=62.241696, exactArea=62.26548245743669, relativeError=3.82016753069444E-4, timeMs=25.1421
+2026-06-21 14:19:26.807 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7046, outside=2954, estimatedArea=62.0048, exactArea=62.26548245743669, relativeError=0.004186628725070645, timeMs=0.2988
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0282
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0282
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.2883
+2026-06-21 14:19:26.809 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.2883
+2026-06-21 14:19:26.810 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-06-21 14:19:26.813 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.1848
+2026-06-21 14:19:26.813 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.1848
+2026-06-21 14:19:26.813 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-06-21 14:19:26.814 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 2 sample sizes
+2026-06-21 14:19:26.814 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:26.814 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0365
+2026-06-21 14:19:26.814 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0365
+2026-06-21 14:19:26.814 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:26.815 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.4047
+2026-06-21 14:19:26.815 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.4047
+2026-06-21 14:19:26.815 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 2
+2026-06-21 14:19:26.816 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-06-21 14:19:26.816 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:26.816 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0285
+2026-06-21 14:19:26.816 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0285
+2026-06-21 14:19:26.816 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:26.817 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3352
+2026-06-21 14:19:26.817 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3352
+2026-06-21 14:19:26.817 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-06-21 14:19:26.820 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.2841
+2026-06-21 14:19:26.820 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.2841
+2026-06-21 14:19:26.820 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-06-21 14:19:43.215 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=50000, inside=35372, outside=14628, estimatedArea=62.25472, exactArea=62.26548245743669, relativeError=1.7284789279594658E-4, timeMs=4.8732
+2026-06-21 14:19:43.246 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707292, outside=292708, estimatedArea=62.241696, exactArea=62.26548245743669, relativeError=3.82016753069444E-4, timeMs=27.0879
+2026-06-21 14:19:43.251 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7046, outside=2954, estimatedArea=62.0048, exactArea=62.26548245743669, relativeError=0.004186628725070645, timeMs=0.3705
+2026-06-21 14:19:43.253 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-06-21 14:19:43.253 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:43.254 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0344
+2026-06-21 14:19:43.254 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0344
+2026-06-21 14:19:43.254 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:43.254 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3515
+2026-06-21 14:19:43.254 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3515
+2026-06-21 14:19:43.255 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-06-21 14:19:43.258 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.5299
+2026-06-21 14:19:43.258 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.5299
+2026-06-21 14:19:43.258 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 2 sample sizes
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0407
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0407
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.36
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.36
+2026-06-21 14:19:43.260 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 2
+2026-06-21 14:19:43.261 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 3 sample sizes
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.0346
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.0346
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=0.3422
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=0.3422
+2026-06-21 14:19:43.262 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-06-21 14:19:43.266 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=3.3325
+2026-06-21 14:19:43.266 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=3.3325
+2026-06-21 14:19:43.266 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 3
+2026-06-21 14:19:49.133 [main] INFO  ru.university.montecarlo.Main - Application started
+2026-06-21 14:19:49.304 [main] INFO  ru.university.montecarlo.Main - Configuration loaded: AppConfig{figureType='DEF', randomSeed=42, experimentSizes=[1000, 10000, 100000, 1000000, 10000000], geometry=GeometryConfig{fx=4.0, fy=0.0, ex=7.0, ey=8.0, dx=15.0, dy=0.0, circleCenterX=7.0, circleCenterY=0.0, radius=8.0}, logging=LoggingConfig{level='INFO', file='logs/app.log'}, output=OutputConfig{exportCsv=true, csvPath='docs/experiment-results.csv'}}
+2026-06-21 14:19:49.307 [main] INFO  r.u.m.experiment.ExperimentRunner - Starting experiment series for 5 sample sizes
+2026-06-21 14:19:49.307 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000
+2026-06-21 14:19:49.309 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000, inside=720, outside=280, estimatedArea=63.36, exactArea=62.26548245743669, relativeError=0.017578239168250204, timeMs=0.7419
+2026-06-21 14:19:49.309 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000, area=63.36, error=0.017578239168250204, timeMs=0.7419
+2026-06-21 14:19:49.309 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000
+2026-06-21 14:19:49.311 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000, inside=7019, outside=2981, estimatedArea=61.7672, exactArea=62.26548245743669, relativeError=0.008002547121951592, timeMs=1.0169
+2026-06-21 14:19:49.311 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000, area=61.7672, error=0.008002547121951592, timeMs=1.0169
+2026-06-21 14:19:49.311 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=100000
+2026-06-21 14:19:49.317 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=100000, inside=70612, outside=29388, estimatedArea=62.13856, exactArea=62.26548245743669, relativeError=0.00203840799793775, timeMs=6.0908
+2026-06-21 14:19:49.317 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=100000, area=62.13856, error=0.00203840799793775, timeMs=6.0908
+2026-06-21 14:19:49.317 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=1000000
+2026-06-21 14:19:49.342 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=1000000, inside=707441, outside=292559, estimatedArea=62.254808, exactArea=62.26548245743669, relativeError=1.7143458968602135E-4, timeMs=24.3575
+2026-06-21 14:19:49.342 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=1000000, area=62.254808, error=1.7143458968602135E-4, timeMs=24.3575
+2026-06-21 14:19:49.342 [main] INFO  r.u.m.experiment.ExperimentRunner - Running experiment for N=10000000
+2026-06-21 14:19:49.584 [main] INFO  r.u.m.montecarlo.MonteCarloEstimator - Monte Carlo estimation completed: samples=10000000, inside=7073487, outside=2926513, estimatedArea=62.2466856, exactArea=62.26548245743669, relativeError=3.018824667349151E-4, timeMs=242.2317
+2026-06-21 14:19:49.584 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment completed: N=10000000, area=62.2466856, error=3.018824667349151E-4, timeMs=242.2317
+2026-06-21 14:19:49.584 [main] INFO  r.u.m.experiment.ExperimentRunner - Experiment series completed. Total results: 5
+2026-06-21 14:19:49.596 [main] INFO  ru.university.montecarlo.Main - Results exported to CSV: docs/experiment-results.csv
+2026-06-21 14:19:49.596 [main] INFO  ru.university.montecarlo.Main - Application finished successfully

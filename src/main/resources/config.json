@@ -1,0 +1,30 @@
+{
+  "figureType": "DEF",
+  "randomSeed": 42,
+  "experimentSizes": [
+    1000,
+    10000,
+    100000,
+    1000000,
+    10000000
+  ],
+  "geometry": {
+    "fx": 4.0,
+    "fy": 0.0,
+    "ex": 7.0,
+    "ey": 8.0,
+    "dx": 15.0,
+    "dy": 0.0,
+    "circleCenterX": 7.0,
+    "circleCenterY": 0.0,
+    "radius": 8.0
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/app.log"
+  },
+  "output": {
+    "exportCsv": true,
+    "csvPath": "docs/experiment-results.csv"
+  }
+}
